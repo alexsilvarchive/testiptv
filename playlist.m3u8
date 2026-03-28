@@ -1,99 +1,79 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hYE2UEI.png" tvg-name="Band (FHD)" group-title="Canais de TV",Band (FHD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Rede_Bandeirantes_logo_2018.svg/1920px-Rede_Bandeirantes_logo_2018.svg.png" tvg-name="Band (Full HD)" group-title="Canais de TV",Band (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27510774.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hYE2UEI.png" tvg-name="Band (HD)" group-title="Canais Extra",Band (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Rede_Bandeirantes_logo_2018.svg/1920px-Rede_Bandeirantes_logo_2018.svg.png" tvg-name="Band" group-title="Canais Extra",Band
 http://lphas.click:80/4199922241/awsedc1485/27510773.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hYE2UEI.png" tvg-name="Band MG (FHD)" group-title="Canais de TV",Band MG (FHD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Rede_Bandeirantes_logo_2018.svg/1920px-Rede_Bandeirantes_logo_2018.svg.png" tvg-name="Band MG (Full HD)" group-title="Canais de TV",Band MG (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27510788.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hYE2UEI.png" tvg-name="Band MG (HD)" group-title="Canais Extra",Band MG (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Rede_Bandeirantes_logo_2018.svg/1920px-Rede_Bandeirantes_logo_2018.svg.png" tvg-name="Band MG" group-title="Canais Extra",Band MG
 http://lphas.click:80/4199922241/awsedc1485/27510787.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KBzOPT6.png" tvg-name="Band Sports (FHD)" group-title="Canais de TV",Band Sports (FHD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png" tvg-name="Band Sports (Full HD)" group-title="Canais de TV",Band Sports (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27510651.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KBzOPT6.png" tvg-name="Band Sports (HD)" group-title="Canais Extra",Band Sports (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png" tvg-name="Band Sports" group-title="Canais Extra",Band Sports
 http://lphas.click:80/4199922241/awsedc1485/27510650.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/99vP9wD.png" tvg-name="Canal Brasil (FHD)" group-title="Canais de TV",Canal Brasil (FHD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b0/CanalBrasilOnAir.png" tvg-name="Canal Brasil (Full HD)" group-title="Canais de TV",Canal Brasil (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27514114.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/99vP9wD.png" tvg-name="Canal Brasil (HD)" group-title="Canais Extra",Canal Brasil (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b0/CanalBrasilOnAir.png" tvg-name="Canal Brasil" group-title="Canais Extra",Canal Brasil
 http://lphas.click:80/4199922241/awsedc1485/27514113.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fzY9di9.png" tvg-name="Futura (FHD)" group-title="Canais de TV",Futura (FHD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Canal_Futura_2022.svg/1920px-Canal_Futura_2022.svg.png" tvg-name="Futura (Full HD)" group-title="Canais de TV",Futura (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27514099.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fzY9di9.png" tvg-name="Futura (HD)" group-title="Canais Extra",Futura (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Canal_Futura_2022.svg/1920px-Canal_Futura_2022.svg.png" tvg-name="Futura" group-title="Canais Extra",Futura
 http://lphas.click:80/4199922241/awsedc1485/27514098.ts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jML1u4O.png" tvg-name="Geekdot" group-title="Canais de TV",Geekdot
 https://stream.ichibantv.com:3764/hybrid/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/35EHiAg.png" tvg-name="Globo - NSC TV (HD)" group-title="Canais Extra",Globo - NSC TV (HD)
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ef/Globo_2025_Vector.svg/revision/latest/scale-to-width-down/1000?cb=20260212193928" tvg-name="Globo | NSC TV" group-title="Canais Extra",Globo | NSC TV
 http://lphas.click:80/4199922241/awsedc1485/27514353.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/35EHiAg.png" tvg-name="Globo NSC TV (FHD)" group-title="Canais de TV",Globo NSC TV (FHD)
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ef/Globo_2025_Vector.svg/revision/latest/scale-to-width-down/1000?cb=20260212193928" tvg-name="Globo | NSC TV (Full HD)" group-title="Canais de TV",Globo | NSC TV (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27514354.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 1 (FHD)" group-title="Canais de TV",HBO Max 1 (FHD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/1920px-SpaceLogo.svg.png" tvg-name="Space (Full HD)" group-title="Canais de TV",Space (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27510367.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 1 (HD)" group-title="Canais Extra",HBO Max 1 (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/1920px-SpaceLogo.svg.png" tvg-name="Space" group-title="Canais Extra",Space
 http://lphas.click:80/4199922241/awsedc1485/27510366.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 2 (FHD)" group-title="Canais de TV",HBO Max 2 (FHD)
-http://lphas.click:80/4199922241/awsedc1485/27510364.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 2 (HD)" group-title="Canais Extra",HBO Max 2 (HD)
-http://lphas.click:80/4199922241/awsedc1485/27510363.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 3 (FHD)" group-title="Canais de TV",HBO Max 3 (FHD)
-http://lphas.click:80/4199922241/awsedc1485/27510361.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 3 (HD)" group-title="Canais Extra",HBO Max 3 (HD)
-http://lphas.click:80/4199922241/awsedc1485/27510360.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 4 (FHD)" group-title="Canais de TV",HBO Max 4 (FHD)
-http://lphas.click:80/4199922241/awsedc1485/27510358.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 4 (HD)" group-title="Canais Extra",HBO Max 4 (HD)
-http://lphas.click:80/4199922241/awsedc1485/27510357.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 5 (FHD)" group-title="Canais de TV",HBO Max 5 (FHD)
-http://lphas.click:80/4199922241/awsedc1485/27510355.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 5 (HD)" group-title="Canais Extra",HBO Max 5 (HD)
-http://lphas.click:80/4199922241/awsedc1485/27510354.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 6 (FHD)" group-title="Canais de TV",HBO Max 6 (FHD)
-http://lphas.click:80/4199922241/awsedc1485/27510352.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DDFWtIK.png" tvg-name="HBO Max 6 (HD)" group-title="Canais Extra",HBO Max 6 (HD)
-http://lphas.click:80/4199922241/awsedc1485/27510351.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZcHrNoa.png" tvg-name="ISTV" group-title="Canais de TV",ISTV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/b/b5/Logotipo_da_ISTV.png" tvg-name="ISTV" group-title="Canais de TV",ISTV
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/R0aflu1.png" tvg-name="Loading" group-title="Canais de TV",Loading
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Loading_TV.svg/1920px-Loading_TV.svg.png" tvg-name="Loading" group-title="Canais de TV",Loading
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://x1co.com.br/logo.png" tvg-name="NickOnline" group-title="Canais de TV",NickOnline
 https://x1co.com.br:8443/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6bLoAO2.png" tvg-name="Record (FHDR)" group-title="Canais de TV",Record (FHDR)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/0/0e/Logotipo_da_Record_%28rede_de_televis%C3%A3o%29.png" tvg-name="Record (Full HDR)" group-title="Canais de TV",Record (Full HDR)
 http://lphas.click:80/4199922241/awsedc1485/27513370.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6bLoAO2.png" tvg-name="Record (HD)" group-title="Canais Extra",Record (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/0/0e/Logotipo_da_Record_%28rede_de_televis%C3%A3o%29.png" tvg-name="Record" group-title="Canais Extra",Record
 http://lphas.click:80/4199922241/awsedc1485/27510879.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6bLoAO2.png" tvg-name="Record MG (FHD)" group-title="Canais de TV",Record MG (FHD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/0/0e/Logotipo_da_Record_%28rede_de_televis%C3%A3o%29.png" tvg-name="Record MG (Full HD)" group-title="Canais de TV",Record MG (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27510910.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6bLoAO2.png" tvg-name="Record MG (HD)" group-title="Canais Extra",Record MG (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/0/0e/Logotipo_da_Record_%28rede_de_televis%C3%A3o%29.png" tvg-name="Record MG" group-title="Canais Extra",Record MG
 http://lphas.click:80/4199922241/awsedc1485/27510908.ts
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png" tvg-name="Record News" group-title="Canais de TV",Record News
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Record_News_logo_2023.svg/1920px-Record_News_logo_2023.svg.png" tvg-name="Record News" group-title="Canais de TV",Record News
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png" tvg-name="Rede Brasil" group-title="Canais de TV",Rede Brasil
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/RBTV23.png" tvg-name="Rede Brasil" group-title="Canais de TV",Rede Brasil
 https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1151111400615550976/MQW6Uj8p.png" tvg-name="Rede Minas" group-title="Canais de TV",Rede Minas
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Logo_da_Rede_Minas.svg/1920px-Logo_da_Rede_Minas.svg.png" tvg-name="Rede Minas" group-title="Canais de TV",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/m9Siu0f.png" tvg-name="RedeTV! (FHDR)" group-title="Canais de TV",RedeTV! (FHDR)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/11/RedeTV%21_2019_logo.png" tvg-name="RedeTV! (Full HDR)" group-title="Canais de TV",RedeTV! (Full HDR)
 http://lphas.click:80/4199922241/awsedc1485/27513368.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/m9Siu0f.png" tvg-name="RedeTV! (HD)" group-title="Canais Extra",RedeTV! (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/11/RedeTV%21_2019_logo.png" tvg-name="RedeTV!" group-title="Canais Extra",RedeTV!
 http://lphas.click:80/4199922241/awsedc1485/27514086.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/SBlCf1m.png" tvg-name="RTP Internacional (Portugal)" group-title="Canais de TV",RTP Internacional (Portugal)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/RTP_Internacional_%282016%29.svg/1920px-RTP_Internacional_%282016%29.svg.png" tvg-name="RTP Internacional (Portugal)" group-title="Canais de TV",RTP Internacional (Portugal)
 https://streaming-live.rtp.pt/liverepeater/rtpi.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/esWXQP3.png" tvg-name="SBT (FHDR)" group-title="Canais de TV",SBT (FHDR)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/4/41/Logotipo_do_SBT.svg/960px-Logotipo_do_SBT.svg.png" tvg-name="SBT (Full HDR)" group-title="Canais de TV",SBT (Full HDR)
 http://lphas.click:80/4199922241/awsedc1485/27513365.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/esWXQP3.png" tvg-name="SBT (HD)" group-title="Canais Extra",SBT (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/4/41/Logotipo_do_SBT.svg/960px-Logotipo_do_SBT.svg.png" tvg-name="SBT" group-title="Canais Extra",SBT
 http://lphas.click:80/4199922241/awsedc1485/27510721.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/esWXQP3.png" tvg-name="SBT MG - TV Alterosa (FHD)" group-title="Canais de TV",SBT MG - TV Alterosa (FHD)
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f6/Altrosa_2010.png/revision/latest?cb=20171007211107" tvg-name="SBT MG | TV Alterosa (Full HD)" group-title="Canais de TV",SBT MG | TV Alterosa (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27510738.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/esWXQP3.png" tvg-name="SBT MG - Tv Alterosa (HD)" group-title="Canais Extra",SBT MG - Tv Alterosa (HD)
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f6/Altrosa_2010.png/revision/latest?cb=20171007211107" tvg-name="SBT MG | TV Alterosa" group-title="Canais Extra",SBT MG | TV Alterosa
 http://lphas.click:80/4199922241/awsedc1485/27510737.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hqKxnCa.png" tvg-name="TV Brasil (FHDR)" group-title="Canais de TV",TV Brasil (FHDR)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/TV_Brasil_logo_2023.svg/1920px-TV_Brasil_logo_2023.svg.png" tvg-name="TV Brasil (Full HDR)" group-title="Canais de TV",TV Brasil (Full HDR)
 http://lphas.click:80/4199922241/awsedc1485/27513339.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hqKxnCa.png" tvg-name="TV Brasil (HD)" group-title="Canais Extra",TV Brasil (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/TV_Brasil_logo_2023.svg/1920px-TV_Brasil_logo_2023.svg.png" tvg-name="TV Brasil" group-title="Canais Extra",TV Brasil
 http://lphas.click:80/4199922241/awsedc1485/27514071.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6xias38.png" tvg-name="TV Cultura (FHD)" group-title="Canais de TV",TV Cultura (FHD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Cultura_logo_2013.svg/960px-Cultura_logo_2013.svg.png" tvg-name="TV Cultura (Full HD)" group-title="Canais de TV",TV Cultura (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27514066.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6xias38.png" tvg-name="TV Cultura (HD)" group-title="Canais Extra",TV Cultura (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Cultura_logo_2013.svg/960px-Cultura_logo_2013.svg.png" tvg-name="TV Cultura" group-title="Canais Extra",TV Cultura
 http://lphas.click:80/4199922241/awsedc1485/27514065.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/77Vszxq.png" tvg-name="TV Escola" group-title="Canais de TV",TV Escola
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b5/TV_Escola.png" tvg-name="TV Escola" group-title="Canais de TV",TV Escola
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/y2Zc44g.png" tvg-name="TV Gazeta (FHD)" group-title="Canais de TV",TV Gazeta (FHD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/TV_Gazeta_2026.svg/1920px-TV_Gazeta_2026.svg.png" tvg-name="TV Gazeta (Full HD)" group-title="Canais de TV",TV Gazeta (Full HD)
 http://lphas.click:80/4199922241/awsedc1485/27514060.ts
-#EXTINF:-1 tvg-logo="https://i.imgur.com/y2Zc44g.png" tvg-name="TV Gazeta (HD)" group-title="Canais Extra",TV Gazeta (HD)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/TV_Gazeta_2026.svg/1920px-TV_Gazeta_2026.svg.png" tvg-name="TV Gazeta" group-title="Canais Extra",TV Gazeta
 http://lphas.click:80/4199922241/awsedc1485/27514059.ts
